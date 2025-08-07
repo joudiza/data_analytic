@@ -1,0 +1,11 @@
+
+order_id,date,customer,city,product,quantity,price,payment_method
+1001,2024-07-01,Ayoub,Casablanca,Laptop,1,900,Cash
+1002,2024-07-01,Sara,Rabat,Headphones,2,50,Card
+1003,2024-07-02,Omar,Fes,Smartphone,1,600,Card
+1004,2024-07-02,Leila,Marrakech,Laptop,1,950,Cash
+1005,2024-07-03,Khalid,Casablanca,Smartwatch,3,70,Paypal
+1006,2024-07-03,Yasmine,Rabat,Smartphone,2,620,Cash
+1007,2024-07-03,Nabil,Fes,Tablet,1,300,Card
+1008,2024-07-04,Hiba,Marrakech,Headphones,1,55,Cash
+1009,2024-07-04,Othman,Casablanca,Laptop,1,870,Card
